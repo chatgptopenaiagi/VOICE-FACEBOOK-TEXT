@@ -14,14 +14,16 @@ Piper is the proposed offline neural speech engine. CPU inference would be the b
 
 These are research candidates. Model availability, attribution, compatibility and redistribution rights remain to be established for each voice.
 
-An explicit voice choice would take priority. Otherwise, a local detector would consider the text and any language hint from the page or track. For short or ambiguous passages, the reader would retain the current language or use the saved default. Each language could have its own preferred voice and speed.
+Pressing the pupil would trigger local language detection on the extracted text. For short passages, the detector would also consider the post or caption language hint, then the browser language if needed. The reader would automatically choose the matching default voice and start the first sentence while preparing the rest.
 
-## One-click installation
+The goal is to include a licensed offline voice for every supported language so first use requires no configuration. Model redistribution rights remain an open dependency. If a preferred voice is missing, the reader would fall back to the same language’s bundled voice. If neither is available, the eye would indicate the unavailable language and return to Ready.
+
+## Optional one-click installation of additional voices
 
 1. The integrated Voice Manager would display language, voice name, download size, source and license information for eligible models.
 2. One **Install** action would download the selected model and matching configuration into temporary storage. A local import option would support offline transfer.
 3. The manager would check file integrity against trusted catalog metadata and confirm compatibility before activating the model. An interrupted update would leave the previous version available.
-4. SQLite would record the installed version and user preferences. The manager would support removal and prompt for a replacement if the default voice disappears.
+4. SQLite would record the installed version and user preferences. Removing an optional voice would restore the bundled default for that language.
 
 ## Speech and reuse
 

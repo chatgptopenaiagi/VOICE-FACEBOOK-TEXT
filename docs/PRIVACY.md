@@ -8,7 +8,8 @@ These are design commitments for future development. No software or privacy cont
 
 | Data | Proposed handling |
 | --- | --- |
-| Post, article or selected text | Read on user action. Keep in session memory and discard on stop, navigation or completion. |
+| Focused post or article | Extract only on Play. Keep in session memory through pause and resume and discard on stop, navigation or completion. |
+| Focus and animation | Use visible page layout and browser focus to locate the post. Drive the mouth from local audio playback. Neither task would need a camera, microphone or clipboard access. |
 | Subtitle files and OCR frames | Read the chosen file or visible region locally. Discard temporary text and frames after use. Leave the original file unchanged. |
 | Generated audio | Buffer locally for playback and release consumed or cancelled segments. |
 | Voice files | Keep installed models in application storage until removal. |

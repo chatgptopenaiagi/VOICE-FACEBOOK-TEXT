@@ -1,21 +1,27 @@
+![Concept VFT. Un ochi albastru plutitor, cu butonul de redare în pupilă, citește cu voce tare o postare în română.](docs/assets/vft-banner.png)
+
 # VOICE FACEBOOK TEXT (VFT)
 
 **CONCEPT ȘI ARHITECTURĂ — ÎNAINTE DE ÎNCEPEREA DEZVOLTĂRII**
 
-> Cât mai multă inteligență în interior. Cât mai puțină complexitate pentru utilizator.  
-> Apasă pe Redare și ascultă.
+> **UN SINGUR BUTON. DOAR ASCULTĂ.**  
+> Un singur buton — detectare automată — redare.
 
-VFT este o propunere pentru o aplicație gratuită, multilingvă, cu sursă deschisă. Scopul este să poți asculta o postare de pe Facebook, un articol de pe internet, un fragment selectat sau subtitrările unui videoclip, folosind voci neuronale naturale care ar funcționa offline. Acest depozit conține doar documentație. Toate funcțiile și pachetele sunt în stadiul de proiect. Nu există încă o aplicație disponibilă.
+VFT este o propunere pentru o aplicație gratuită, multilingvă, cu sursă deschisă, care ar citi cu voce tare postări de pe Facebook, articole de pe internet și subtitrări video. Imaginea de mai sus prezintă viitoarea mascotă interactivă din browser. Depozitul conține doar ilustrația de concept și documentația. Toate funcțiile și pachetele sunt în stadiul de proiect.
 
 [English](README.md) · [Deutsch](README.de.md)
 
-## Cum ar funcționa redarea
+## Ochiul albastru plutitor
 
-Pe o postare compatibilă, butonul **Redare** ar porni citirea textului autorului. Citirea s-ar opri la sfârșitul postării și ar omite meniurile, reacțiile, comentariile și postările vecine. Dacă textul nu poate fi delimitat cu precizie, ai putea selecta manual fragmentul dorit. Pentru videoclipuri, citirea subtitrărilor ar urma poziția curentă de redare.
+Mascota originală VFT ar rămâne mereu la îndemână în browser, chiar și când derulezi pagina. **Pupila este butonul de redare.** Gura mascotei s-ar mișca în ritmul vorbirii.
 
-Sunt planificate un browser pentru calculator bazat pe Chromium, un browser pentru Android și extensii pentru Chrome, Edge și Firefox. Managerul de voci ar permite instalarea unei voci cu un singur clic. Aplicația ar detecta automat limba și ar propune o voce pentru română, germană sau engleză. Ai putea schimba alegerea manual.
+1. **Apasă pentru redare.** VFT ar identifica automat postarea de pe Facebook aflată în prim-plan, ar extrage textul autorului, ar detecta limba, ar alege o voce neuronală offline potrivită și ar începe imediat să citească. Ar omite meniurile, reacțiile, comentariile și postările vecine.
+2. **Apasă din nou pentru pauză.** Vocea și mișcarea gurii s-ar opri simultan.
+3. **Apasă încă o dată pentru reluare.** Citirea aceleiași postări ar continua de unde ai rămas, chiar dacă ai derulat pagina.
 
-După instalarea vocilor, Piper ar genera sunetul local. Accesarea paginilor online și descărcarea vocilor ar necesita în continuare o conexiune la internet.
+Pentru postarea „Bună dimineața!” din imagine, o singură apăsare ar porni citirea în română. Nu ar fi nevoie să selectezi, să copiezi sau să lipești textul ori să configurezi aplicația.
+
+**Cât mai multă inteligență în interior. Cât mai puțină complexitate pentru utilizator.** Același buton este prevăzut pentru browserele dedicate de pe calculator și Android și pentru extensiile Chrome, Edge și Firefox. Primele limbi propuse sunt româna, germana și engleza. Managerul de voci ar permite instalarea opțională a altor voci.
 
 ## Distribuție planificată
 

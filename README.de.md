@@ -1,21 +1,27 @@
+![VFT-Konzeptbild. Ein schwebendes blaues Auge mit einer Wiedergabetaste in der Pupille liest einen rumänischen Facebook-Beitrag vor.](docs/assets/vft-banner.png)
+
 # VOICE FACEBOOK TEXT (VFT)
 
 **KONZEPT UND ARCHITEKTUR — VOR ENTWICKLUNGSBEGINN**
 
-> Maximale Intelligenz im Inneren. Minimale Komplexität bei der Bedienung.  
-> Einfach auf Wiedergabe drücken und zuhören.
+> **EINE TASTE. EINFACH ZUHÖREN.**  
+> Eine einzige Taste — automatische Erkennung — Wiedergabe.
 
-VFT ist ein Entwurf für eine kostenlose, mehrsprachige Open-Source-Vorlesesoftware. Natürliche neuronale Stimmen sollen einzelne Facebook-Beiträge, Webartikel, markierten Text und Videountertitel offline vorlesen. Dieses Repository enthält ausschließlich Dokumentation. Sämtliche Funktionen und Pakete sind geplant. Es gibt noch keine verfügbare Software.
+VFT ist ein Entwurf für eine kostenlose, mehrsprachige Open-Source-Software zum Vorlesen von Facebook-Beiträgen, Webartikeln und Videountertiteln. Das Bild oben zeigt den geplanten interaktiven Begleiter im Browser. Dieses Repository enthält ausschließlich das Konzeptbild und die Dokumentation. Sämtliche Funktionen und Pakete sind geplant.
 
 [English](README.md) · [Română](README.ro.md)
 
-## So soll die Wiedergabe funktionieren
+## Das schwebende blaue Auge
 
-Bei einem unterstützten Beitrag würde **Wiedergabe** den Beitragstext vorlesen und am Ende dieses Beitrags anhalten. Menüs, Reaktionen, Kommentare und benachbarte Beiträge würden übersprungen. Falls die Grenzen unklar sind, könntest du den gewünschten Abschnitt selbst markieren. Bei Videos würde sich die Sprachausgabe nach der aktuellen Wiedergabeposition richten.
+Das eigens für VFT entworfene Maskottchen soll im Browser auch beim Scrollen stets erreichbar bleiben. **Die Pupille ist die Wiedergabetaste.** Der Mund würde sich im Takt der gesprochenen Wörter bewegen.
 
-Geplant sind ein eigener Chromium-basierter Desktop-Browser, ein Android-Browser und Erweiterungen für Chrome, Edge und Firefox. Über die Stimmenverwaltung ließen sich Stimmen mit einem Klick installieren. Die automatische Spracherkennung würde eine Stimme für Rumänisch, Deutsch oder Englisch vorschlagen. Du könntest die Auswahl jederzeit ändern.
+1. **Einmal drücken zum Vorlesen.** VFT würde den Facebook-Beitrag im Fokus erkennen, den Beitragstext herausfiltern, die Sprache bestimmen, eine passende neuronale Offline-Stimme wählen und sofort vorlesen. Menüs, Reaktionen, Kommentare und benachbarte Beiträge würden übersprungen.
+2. **Erneut drücken zum Pausieren.** Stimme und Mundbewegung würden gleichzeitig anhalten.
+3. **Noch einmal drücken zum Fortsetzen.** VFT würde denselben Beitrag an der pausierten Stelle weiterlesen, auch wenn du weitergescrollt hast.
 
-Nach der Installation der Stimmen würde Piper die Sprache lokal erzeugen. Das Laden von Online-Inhalten und das Herunterladen von Stimmen würden weiterhin eine Internetverbindung erfordern.
+Beim abgebildeten Beitrag „Bună dimineața!“ würde ein Tastendruck genügen, um den Text auf Rumänisch zu hören. Du müsstest weder Text markieren, kopieren oder einfügen noch Einstellungen vornehmen.
+
+**Maximale Intelligenz im Inneren. Minimale Komplexität bei der Bedienung.** Dieselbe Taste ist für die eigenen Desktop- und Android-Browser sowie für die Erweiterungen für Chrome, Edge und Firefox geplant. Die ersten vorgesehenen Sprachen sind Rumänisch, Deutsch und Englisch. Weitere Stimmen ließen sich über die optionale Stimmenverwaltung installieren.
 
 ## Geplante Pakete
 

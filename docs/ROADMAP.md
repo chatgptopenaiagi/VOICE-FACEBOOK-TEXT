@@ -2,16 +2,16 @@
 
 **CONCEPT AND ARCHITECTURE — PRE-DEVELOPMENT**
 
-The current scope ends with documentation. All phases below are future work. Dates, platform availability and release versions remain undecided.
+**ONE BUTTON. JUST LISTEN.** The current scope ends with the [mascot concept](assets/vft-banner.png) and documentation. All phases below are future work. Dates, platform availability and release versions remain undecided.
 
 | Phase | Planned work | Goal before advancing |
 | --- | --- | --- |
-| 1. Voice feasibility | Review Free Bible Reader reuse, Piper Neural Voice Research, model rights and CPU inference. Choose an open-source license. | Identify suitable Romanian, German and English models and document what may be redistributed. |
-| 2. Local reader | Design the shared session, Piper playback, Voice Manager, one-click installation, SQLite settings and automatic language detection. | Read a passage offline with an installed voice and allow manual override, pause and stop. |
-| 3. Desktop reading | Build the dedicated Chromium browser, selection command, article extraction and per-post Play control. | Read one chosen post without including neighboring content and offer selection when uncertain. |
-| 4. Extensions | Add the local companion and adapters for Chrome, Edge and Firefox. | Provide consistent playback with limited permissions and clear behavior when the companion is unavailable. |
+| 1. Voice feasibility | Review Free Bible Reader reuse, Piper Neural Voice Research, model rights and CPU inference. Choose an open-source license. | Identify a redistributable default voice for each of Romanian, German and English so first use requires no setup. |
+| 2. Local reader | Plan automatic language detection, Piper voice selection, sentence playback, SQLite preferences and the optional Voice Manager. | Start speaking the first sentence locally without asking the listener to choose a language or voice. |
+| 3. Desktop companion | Add the floating eye to the dedicated Chromium browser. Resolve the focused Facebook post or article and isolate its text. | One press starts speech, the next pauses and the third resumes the same passage. The mouth follows audible speech and rests during silence. |
+| 4. Extensions | Adapt the eye and local speech connection for Chrome, Edge and Firefox. | Keep one accessible button in reach while scrolling. Handle ambiguous focus without reading the wrong post or asking for text selection. |
 | 5. Video narration | Add accessible tracks, SRT, VTT, ASS, SSA, playback synchronization and optional local OCR. | Keep speech aligned across pauses, seeks and speed changes. |
-| 6. Android | Adapt the browser and reader for touch, background playback and Bluetooth. | Preserve user control during screen lock, interruptions and output changes. |
+| 6. Android | Adapt the floating eye for touch, background playback and Bluetooth. | Keep the eye and system playback state in sync through screen lock, interruptions and output changes. |
 | 7. Distribution | Evaluate optional GPU acceleration, accessibility, privacy, licensing and packaging for each target. | Document supported configurations, offline behavior and known limitations before publishing any package. |
 
 ## Proposed distribution targets

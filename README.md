@@ -1,20 +1,27 @@
+![VFT concept art. A floating blue eye with a Play button in its pupil reads a Romanian Facebook post aloud.](docs/assets/vft-banner.png)
+
 # VOICE FACEBOOK TEXT (VFT)
 
 **CONCEPT AND ARCHITECTURE — PRE-DEVELOPMENT**
 
-> MAXIMUM INTERNAL INTELLIGENCE.  
-> MINIMUM EXTERNAL COMPLEXITY.  
-> JUST PRESS PLAY AND LISTEN.
+> **ONE BUTTON. JUST LISTEN.**  
+> ONE SINGLE BUTTON — AUTOMATIC DETECTION — PLAY.
 
-VFT is a proposal for a free, open-source, multilingual reader. The goal is to let people listen to a single Facebook post, a website article, selected text or video subtitles using natural-sounding offline neural voices. This repository contains documentation only. All features and packages are planned. No software is available yet.
+VFT is a proposal for a free, open-source, multilingual reader for Facebook posts, web articles and video subtitles. The banner shows the proposed browser companion. This repository contains concept art and documentation only. All features and packages are planned.
 
 [Română](README.ro.md) · [Deutsch](README.de.md)
 
-## What pressing Play should do
+## The floating blue eye
 
-On a compatible post, **Play** would read the author’s text and stop at the end of that post. It would skip menus, reactions, comments and neighboring posts. If the reader cannot identify the correct text, the user could select the passage directly. For video, narration would follow the playback clock.
+VFT’s original blue mascot would stay within reach as you scroll. **Its pupil is the Play button.** Its mouth would move in time with the voice.
 
-The proposed desktop and Android browsers and the Chrome, Edge and Firefox extensions would share the same reading rules. A Voice Manager would offer one-click voice installation. Language detection would suggest a voice for Romanian, German or English, with a manual override. Once installed, voices would run locally. Loading online content and downloading voices would still require connectivity.
+1. **Press to play.** VFT would find the Facebook post in focus, extract the author’s text, detect its language, choose a matching offline neural voice and start reading immediately. It would skip menus, reactions, comments and neighboring posts.
+2. **Press again to pause.** The voice and mouth would stop together.
+3. **Press again to resume.** The same post would continue from where you paused, even if you scrolled.
+
+For the “Bună dimineața!” post in the banner, one press would start a Romanian voice. No text selection, copying, pasting or setup would be required.
+
+**Maximum internal intelligence. Minimum external complexity.** The desktop and Android browsers and the Chrome, Edge and Firefox extensions would share this interaction. Romanian, German and English are the first planned languages. An optional Voice Manager would offer additional voices.
 
 ## Design documents
 
