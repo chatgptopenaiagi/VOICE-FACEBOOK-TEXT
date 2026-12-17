@@ -29,4 +29,14 @@ Windows EXE și ZIP portabil, Android APK, Linux DEB și TAR.GZ, Python WHL, o e
 
 Documentație în engleză · [Arhitectură](docs/ARCHITECTURE.md) · [Etape de dezvoltare](docs/ROADMAP.md) · [Confidențialitate](docs/PRIVACY.md)
 
-VFT este un proiect independent, fără afiliere la Meta sau Facebook. Nu este susținut sau sponsorizat de aceste companii.
+## Drepturi de autor, licențe și independență
+
+> Software liber pentru omenire.  
+> Recunoaștere pentru creatorii săi.  
+> Libertatea de a studia, îmbunătăți și distribui.
+
+Documentația originală este disponibilă sub licența [CC BY-SA 4.0](LICENSE), în măsura în care există drepturi ce pot fi acordate. Vezi [drepturile de autor și atribuirea](COPYRIGHT.md). Pentru viitorul software se propune [GPL-3.0-or-later](docs/LICENSING-STRATEGY.md), sub rezerva verificării compatibilității dependențelor. Modelele vocale și componentele terților își păstrează licențele proprii.
+
+Oamenii au stabilit direcția creativă, iar inteligența artificială a asistat la redactarea documentației. Bannerul generat cu IA și ilustrația mascotei sunt excluse din licența documentației. Sunt rezervate doar drepturile recunoscute de lege. Vezi [contribuția IA](docs/AI-ATTRIBUTION.md) și [proprietatea intelectuală și istoricul proiectului](docs/INTELLECTUAL-PROPERTY.md).
+
+**VOICE FLOATING TEXT — VFT** este denumirea propusă pentru marca independentă. VFT nu este afiliat, susținut sau sponsorizat de Meta Platforms, Facebook ori alți terți. Mărcile terților aparțin titularilor respectivi. Vezi [mărcile](TRADEMARKS.md) și [mențiunile privind terții](THIRD_PARTY_NOTICES.md).

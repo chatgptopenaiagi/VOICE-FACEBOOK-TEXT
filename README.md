@@ -39,4 +39,14 @@ For the “Bună dimineața!” post in the banner, one press would start a Roma
 
 Windows EXE and portable ZIP, Android APK, Linux DEB and TAR.GZ, Python WHL, a Chromium extension for Chrome and Edge, and a Firefox extension.
 
-VFT is an independent project. It is not affiliated with, endorsed by or sponsored by Meta or Facebook.
+## Copyright, licensing and independence
+
+> FREE SOFTWARE FOR HUMANITY.  
+> RECOGNITION FOR ITS CREATORS.  
+> FREEDOM TO STUDY, IMPROVE AND SHARE.
+
+The original documentation is licensed under [CC BY-SA 4.0](LICENSE) to the extent rights exist and can be licensed. See [copyright and attribution](COPYRIGHT.md). [GPL-3.0-or-later](docs/LICENSING-STRATEGY.md) is proposed for future software, subject to dependency compatibility review. Voice models and third-party components retain their own licenses.
+
+Humans directed the concept and AI assisted with the documentation. The AI-generated banner and mascot artwork are outside the documentation license. Only legally applicable rights are reserved. See [AI attribution](docs/AI-ATTRIBUTION.md) and [intellectual property and history](docs/INTELLECTUAL-PROPERTY.md).
+
+**VOICE FLOATING TEXT — VFT** is the proposed independent brand. VFT has no affiliation with, endorsement from or sponsorship by Meta Platforms, Facebook or other third parties. Their marks remain with their respective holders. See [trademarks](TRADEMARKS.md) and [third-party notices](THIRD_PARTY_NOTICES.md).

@@ -29,4 +29,14 @@ Windows-EXE und portables ZIP-Archiv, Android-APK, Linux-Pakete als DEB und TAR.
 
 Englischsprachige Dokumentation · [Architektur](docs/ARCHITECTURE.md) · [Entwicklungsplan](docs/ROADMAP.md) · [Datenschutz](docs/PRIVACY.md)
 
-VFT ist ein unabhängiges Projekt. Es besteht keine Verbindung zu Meta oder Facebook. Das Projekt wird von diesen Unternehmen weder unterstützt noch gesponsert.
+## Urheberrecht, Lizenzen und Unabhängigkeit
+
+> Freie Software für die Menschheit.  
+> Anerkennung für ihre Schöpfer.  
+> Die Freiheit, Software zu studieren, zu verbessern und weiterzugeben.
+
+Die ursprüngliche Dokumentation steht unter [CC BY-SA 4.0](LICENSE), soweit entsprechende Rechte bestehen und eingeräumt werden können. Siehe [Urheberrecht und Namensnennung](COPYRIGHT.md). Für künftige Software ist [GPL-3.0-or-later](docs/LICENSING-STRATEGY.md) vorgeschlagen. Die Lizenzkompatibilität der Abhängigkeiten ist noch zu prüfen. Für Sprachmodelle und Drittkomponenten gelten die jeweiligen Originallizenzen.
+
+Menschen gaben die kreative Richtung vor. KI unterstützte die Erstellung der Dokumentation. Das KI-generierte Banner und die Maskottchengrafik sind von der Dokumentationslizenz ausgenommen. Vorbehalten bleiben nur gesetzlich bestehende Rechte. Siehe [KI-Einsatz](docs/AI-ATTRIBUTION.md) und [geistiges Eigentum und Projektgeschichte](docs/INTELLECTUAL-PROPERTY.md).
+
+**VOICE FLOATING TEXT — VFT** ist als eigenständige Marke vorgeschlagen. VFT ist unabhängig und weder mit Meta Platforms, Facebook noch mit anderen Dritten verbunden. Diese unterstützen oder sponsern VFT nicht. Ihre Marken verbleiben bei den jeweiligen Inhabern. Siehe [Marken](TRADEMARKS.md) und [Hinweise zu Dritten](THIRD_PARTY_NOTICES.md).
