@@ -18,6 +18,14 @@ Pressing the pupil would trigger local language detection on the extracted text.
 
 The goal is to include a licensed offline voice for every supported language so first use requires no configuration. Model redistribution rights remain an open dependency. If a preferred voice is missing, the reader would fall back to the same language’s bundled voice. If neither is available, the eye would indicate the unavailable language and return to Ready.
 
+## From language hints to speech
+
+The proposed [Piper runtime](https://github.com/OHF-Voice/piper1-gpl) would work independently of Qwen. The [hybrid pipeline](HYBRID-READING-PIPELINE.md) could supply validated language spans and pronunciation hints for mixed-language text. The voice selector would resolve each recommendation against installed voices and preferences. If assistance fails, ordinary detection and playback would continue.
+
+Pronunciation rules would work on a temporary speech representation. For an abbreviation, number, date or currency, a hint could choose a supported reading of the exact source token. Ambiguous tokens would retain a literal reading. No generated sentence could replace the original. Voice changes would preserve source order and playback timing would drive the mouth across language changes.
+
+The audio queue would have priority over model inference. Under resource pressure the reader would skip optional analysis before risking audio interruptions. The [AI Model Manager](AI-MODEL-MANAGER.md) would manage language models separately from voices.
+
 ## Optional one-click installation of additional voices
 
 1. The integrated Voice Manager would display language, voice name, download size, source and license information for eligible models.

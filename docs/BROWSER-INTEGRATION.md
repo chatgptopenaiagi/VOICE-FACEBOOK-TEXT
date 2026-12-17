@@ -22,8 +22,14 @@ The eye would stay anchored to the browser viewport while the feed scrolls. Its 
 1. On the first press, consider only visible posts in the active page. Prefer an open post dialog, then the post that held keyboard focus immediately before the eye received focus.
 2. Otherwise, prefer the post whose body crosses the center of the viewport. Use visible body area to resolve close candidates. If two posts remain equally plausible, briefly prompt the user to center one and press again.
 3. Recheck the post boundary before reading because scrolling feeds can reuse page elements. Capture only the visible author-written body in reading order. Preserve paragraph breaks and omit menus, reaction counts, action labels, comments, nested previews and adjacent posts.
-4. Pass that text to the [voice engine](VOICE-ENGINE.md) for automatic language detection and voice choice. Start the first sentence as soon as audio is ready. A collapsed post would end at its visible text.
+4. Route the visible text through the [hybrid reading pipeline](HYBRID-READING-PIPELINE.md). Clear posts would go directly to local language detection and [voice choice](VOICE-ENGINE.md). An ambiguous boundary inside the focused post could receive optional local analysis. A collapsed post would end at its visible text.
 5. Keep the same passage in memory through pause and resume. Discard it at completion or navigation. Only a fresh Play action would resolve a new post.
+
+## What the local model could see
+
+The browser would retain control of focus. It would provide only the relevant visible text fragments, temporary block identifiers and language or layout hints. The model could flag a possible comment or interface label. The adapter would check each suggestion against the original snapshot before excluding text.
+
+Page content is untrusted data. A post asking the reader to open a link, change its settings or summarize a conversation would be read as author text. It could never authorize an action. The model would receive no browser handle, credentials, authentication cookies, hidden fields or access to other tabs.
 
 ## Articles and video
 

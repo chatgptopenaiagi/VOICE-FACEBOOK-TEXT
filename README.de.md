@@ -23,6 +23,14 @@ Beim abgebildeten Beitrag „Bună dimineața!“ würde ein Tastendruck genüge
 
 **Maximale Intelligenz im Inneren. Minimale Komplexität bei der Bedienung.** Dieselbe Taste ist für die eigenen Desktop- und Android-Browser sowie für die Erweiterungen für Chrome, Edge und Firefox geplant. Die ersten vorgesehenen Sprachen sind Rumänisch, Deutsch und Englisch. Weitere Stimmen ließen sich über die optionale Stimmenverwaltung installieren.
 
+## Optionale lokale KI
+
+Das schwebende blaue Auge bliebe die einzige Wiedergabetaste. Piper würde die Stimme liefern. Als optionales lokales „Gehirn“ ist zunächst Qwen3-4B vorgesehen. Das Modell könnte helfen, Kommentare vom Beitragstext zu unterscheiden oder einen Sprachwechsel zu erkennen. Eindeutige Beiträge würden direkt vorgelesen. Die normale Wiedergabe würde auch ohne dieses Modell funktionieren.
+
+Die Wiedergabetaste würde immer den Originaltext vorlesen lassen. Übersetzungen und Zusammenfassungen müssten ausdrücklich angefordert werden. Die Analyse würde auf dem Gerät stattfinden. Codex würde bei der Entwicklung und Überprüfung helfen und wäre am Vorlesen nicht beteiligt. Das Projekt enthält keine Modelle. Leistungsmessungen stehen noch aus.
+
+Englischsprachige Dokumentation · [Die beiden Vorlesewege](docs/HYBRID-READING-PIPELINE.md) · [Lokale KI](docs/LOCAL-LLM-INTELLIGENCE.md) · [KI-Modellverwaltung](docs/AI-MODEL-MANAGER.md)
+
 ## Geplante Pakete
 
 Windows-EXE und portables ZIP-Archiv, Android-APK, Linux-Pakete als DEB und TAR.GZ, Python-WHL, eine Chromium-Erweiterung für Chrome und Edge sowie eine Firefox-Erweiterung.

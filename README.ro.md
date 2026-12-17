@@ -23,6 +23,14 @@ Pentru postarea „Bună dimineața!” din imagine, o singură apăsare ar porn
 
 **Cât mai multă inteligență în interior. Cât mai puțină complexitate pentru utilizator.** Același buton este prevăzut pentru browserele dedicate de pe calculator și Android și pentru extensiile Chrome, Edge și Firefox. Primele limbi propuse sunt româna, germana și engleza. Managerul de voci ar permite instalarea opțională a altor voci.
 
+## Inteligență artificială locală opțională
+
+Ochiul albastru plutitor ar rămâne singurul buton de redare. Piper ar fi vocea, iar Qwen3-4B este primul model propus pentru rolul de „creier” local opțional. Acesta ar putea deosebi un comentariu de textul postării sau identifica trecerea de la o limbă la alta. Postările clare ar fi citite direct. Citirea obișnuită ar funcționa și fără acest model.
+
+Butonul de redare ar porni întotdeauna citirea textului original. Traducerile și rezumatele ar necesita o cerere explicită. Analiza s-ar face pe dispozitiv. Codex ar ajuta la dezvoltare și verificare, fără a participa la citire. Proiectul nu include modele și nu există încă rezultate ale măsurătorilor de performanță.
+
+Documentație în engleză · [Cele două căi de citire](docs/HYBRID-READING-PIPELINE.md) · [Inteligență locală](docs/LOCAL-LLM-INTELLIGENCE.md) · [Gestionarea modelelor IA](docs/AI-MODEL-MANAGER.md)
+
 ## Distribuție planificată
 
 Windows EXE și ZIP portabil, Android APK, Linux DEB și TAR.GZ, Python WHL, o extensie Chromium pentru Chrome și Edge și o extensie Firefox.

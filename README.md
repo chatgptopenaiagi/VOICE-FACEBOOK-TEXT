@@ -23,11 +23,20 @@ For the “Bună dimineața!” post in the banner, one press would start a Roma
 
 **Maximum internal intelligence. Minimum external complexity.** The desktop and Android browsers and the Chrome, Edge and Firefox extensions would share this interaction. Romanian, German and English are the first planned languages. An optional Voice Manager would offer additional voices.
 
+## Optional local intelligence
+
+The floating blue eye would remain the only playback control. Piper would provide the voice. Qwen3-4B is the first candidate for an optional local “brain” that could help distinguish a comment from a post or recognize a language switch. Clear posts would bypass the model. Standard reading would work without it.
+
+Play would always read the author’s original words. Translation and summaries would require an explicit request. Posts would stay on the device during analysis. Codex would assist with development and verification outside the reading session. No model is bundled and no performance results are available.
+
 ## Design documents
 
 | Document | Main question |
 | --- | --- |
 | [Architecture](docs/ARCHITECTURE.md) | How would the clients share a local reading pipeline? |
+| [Hybrid reading pipeline](docs/HYBRID-READING-PIPELINE.md) | When would the reader ask for help and how would it preserve the source text? |
+| [Local intelligence](docs/LOCAL-LLM-INTELLIGENCE.md) | Which model, hardware and benchmarks are proposed? |
+| [AI Model Manager](docs/AI-MODEL-MANAGER.md) | How could users reuse or install optional models? |
 | [Browser integration](docs/BROWSER-INTEGRATION.md) | Which text belongs to the item the user chose? |
 | [Subtitle engine](docs/SUBTITLE-ENGINE.md) | How would narration stay in sync with video? |
 | [Voice engine](docs/VOICE-ENGINE.md) | How would VFT choose, install and run voices? |
