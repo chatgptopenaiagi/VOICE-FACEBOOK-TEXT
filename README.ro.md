@@ -31,6 +31,12 @@ Documentație în engleză · [Arhitectură](docs/ARCHITECTURE.md) · [Etape de 
 
 ## Drepturi de autor, licențe și independență
 
+> **© 2026 Mihai-Bogdan Simion**<br>
+> Fondatorul proiectului VOICE FACEBOOK TEXT (VFT) și inițiatorul conceptului.<br>
+> GitHub: [@chatgptopenaiagi](https://github.com/chatgptopenaiagi)<br>
+> Proiect dezvoltat cu ajutorul instrumentelor de inteligență artificială ChatGPT și Codex de la OpenAI.<br>
+> Documentația originală este disponibilă sub licența [CC BY-SA 4.0](LICENSE).
+
 > Software liber pentru omenire.  
 > Recunoaștere pentru creatorii săi.  
 > Libertatea de a studia, îmbunătăți și distribui.

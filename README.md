@@ -41,6 +41,12 @@ Windows EXE and portable ZIP, Android APK, Linux DEB and TAR.GZ, Python WHL, a C
 
 ## Copyright, licensing and independence
 
+> **© 2026 Mihai-Bogdan Simion**<br>
+> Project founder and concept originator of VOICE FACEBOOK TEXT (VFT).<br>
+> GitHub: [@chatgptopenaiagi](https://github.com/chatgptopenaiagi)<br>
+> Developed with AI assistance from OpenAI ChatGPT and Codex.<br>
+> Original documentation licensed under [CC BY-SA 4.0](LICENSE).
+
 > FREE SOFTWARE FOR HUMANITY.  
 > RECOGNITION FOR ITS CREATORS.  
 > FREEDOM TO STUDY, IMPROVE AND SHARE.

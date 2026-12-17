@@ -31,6 +31,12 @@ Englischsprachige Dokumentation · [Architektur](docs/ARCHITECTURE.md) · [Entwi
 
 ## Urheberrecht, Lizenzen und Unabhängigkeit
 
+> **© 2026 Mihai-Bogdan Simion**<br>
+> Gründer des Projekts VOICE FACEBOOK TEXT (VFT) und Ideengeber für das ursprüngliche Konzept.<br>
+> GitHub: [@chatgptopenaiagi](https://github.com/chatgptopenaiagi)<br>
+> Entwickelt mit Unterstützung der KI-Werkzeuge ChatGPT und Codex von OpenAI.<br>
+> Die ursprüngliche Dokumentation steht unter [CC BY-SA 4.0](LICENSE).
+
 > Freie Software für die Menschheit.  
 > Anerkennung für ihre Schöpfer.  
 > Die Freiheit, Software zu studieren, zu verbessern und weiterzugeben.
